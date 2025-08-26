@@ -18,7 +18,7 @@ public class ShadowDomAssignment {
 
         By inputTextBoxLocator=By.cssSelector("input#email");
         WebElement inputTextBox=driver.findElement(inputTextBoxLocator);
-                inputTextBox.sendKeys("priyagarg34@gmail.com");
+                inputTextBox.sendKeys("priya");
 
        By divHeaderLocator=By.cssSelector("div.header");
         WebElement divHeader= driver.findElement(divHeaderLocator);
